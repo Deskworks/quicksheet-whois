@@ -1,0 +1,12 @@
+{
+  "name": "quicksheet-whois",
+  "version": "1.0.0",
+  "description": "WHOIS lookup for domains and IP addresses — registrar, status, expiry dates, nameservers",
+  "prefix": "whois:",
+  "entry": "dotnet run --project QuickSheetWhois.csproj",
+  "params": ["target"],
+  "width": 1,
+  "height": 9,
+  "author": "Deskworks",
+  "repository": "https://github.com/Deskworks/quicksheet-whois"
+}
